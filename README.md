@@ -118,15 +118,15 @@ Crafting modern, responsive web interfaces using **JavaScript, HTML5, CSS3**, an
 <!-- GITHUB-LANGUAGES:START -->
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Go-29.6%25-5EEAD4?style=flat-square&labelColor=0d1117" alt="Go" />
-  <img src="https://img.shields.io/badge/JavaScript-21.1%25-5EEAD4?style=flat-square&labelColor=0d1117" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/CSS-10.5%25-A78BFA?style=flat-square&labelColor=0d1117" alt="CSS" />
-  <img src="https://img.shields.io/badge/HTML-10.2%25-A78BFA?style=flat-square&labelColor=0d1117" alt="HTML" />
-  <img src="https://img.shields.io/badge/Python-8.8%25-FBBF24?style=flat-square&labelColor=0d1117" alt="Python" />
-  <img src="https://img.shields.io/badge/Rust-8.5%25-FBBF24?style=flat-square&labelColor=0d1117" alt="Rust" />
-  <img src="https://img.shields.io/badge/TypeScript-5.2%25-FBBF24?style=flat-square&labelColor=0d1117" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/SCSS-3.9%25-FBBF24?style=flat-square&labelColor=0d1117" alt="SCSS" />
-  <img src="https://img.shields.io/badge/C-1.5%25-FBBF24?style=flat-square&labelColor=0d1117" alt="C" />
+  <img src="https://img.shields.io/badge/Go-26.0%25-5EEAD4?style=flat-square&labelColor=0d1117" alt="Go" />
+  <img src="https://img.shields.io/badge/JavaScript-18.9%25-A78BFA?style=flat-square&labelColor=0d1117" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-15.5%25-A78BFA?style=flat-square&labelColor=0d1117" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/CSS-10.2%25-A78BFA?style=flat-square&labelColor=0d1117" alt="CSS" />
+  <img src="https://img.shields.io/badge/HTML-9.0%25-FBBF24?style=flat-square&labelColor=0d1117" alt="HTML" />
+  <img src="https://img.shields.io/badge/Python-7.7%25-FBBF24?style=flat-square&labelColor=0d1117" alt="Python" />
+  <img src="https://img.shields.io/badge/Rust-7.4%25-FBBF24?style=flat-square&labelColor=0d1117" alt="Rust" />
+  <img src="https://img.shields.io/badge/SCSS-3.5%25-FBBF24?style=flat-square&labelColor=0d1117" alt="SCSS" />
+  <img src="https://img.shields.io/badge/C-1.3%25-FBBF24?style=flat-square&labelColor=0d1117" alt="C" />
 </p>
 
 <!-- GITHUB-LANGUAGES:END -->
